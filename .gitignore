@@ -1,0 +1,9 @@
+node_modules/
+*.csv
+*.json
+!package.json
+!tsconfig.json
+*.xlsx
+*.tmp
+.env*
+.DS_Store
